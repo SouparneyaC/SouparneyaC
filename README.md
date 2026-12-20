@@ -26,6 +26,6 @@ A firm's 13F total can hide submanagers moving the same stock in opposite direct
 
 ## Technical interests
 
-Lately I've been reading about probability calibration and market microstructure, and about how data structures and queueing choices show up as latency in real-time systems.
+I'm interested in probability calibration and market microstructure, and in how data structures and queueing choices show up as latency in real-time systems.
 
 [Personal website](https://souparneyac.github.io/)
