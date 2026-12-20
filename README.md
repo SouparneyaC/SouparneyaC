@@ -1,6 +1,6 @@
 # Souparneya Chakrabarti
 
-I graduated from the University of Illinois Chicago with a BS in Mathematics, a BA in Economics and a minor in Finance. My work combines statistical modeling and systems engineering, from forecasting match outcomes to measuring how quickly market data reaches an order book.
+I graduated from the University of Illinois Chicago with a BS in Mathematics, a BA in Economics and a minor in Finance. Most of what I build is either a statistical model or the system that feeds one. The projects below range from World Cup forecasts to timing how long a market data message takes to reach an order book.
 
 ## Selected projects
 
@@ -26,6 +26,6 @@ A firm's 13F total can hide submanagers moving the same stock in opposite direct
 
 ## Technical interests
 
-I’m interested in probability calibration, market microstructure and how data structures and queueing decisions affect latency in real-time systems.
+Lately I've been reading about probability calibration and market microstructure, and about how data structures and queueing choices show up as latency in real-time systems.
 
 [Personal website](https://souparneyac.github.io/)
