@@ -6,11 +6,11 @@ I graduated from the University of Illinois Chicago with a BS in Mathematics, a 
 
 ### [Low-Latency Market Data System](https://github.com/SouparneyaC/kalshi-orderbook-dashboard)
 
-I built an asynchronous Python service that maintains Kalshi order books in memory and requests fresh snapshots when it detects gaps in the WebSocket sequence. Over a 48-hour run, the service averaged 5,852 messages per second across all feeds, with a median of 0.01 ms from receipt to book update.
+An async Python service that keeps Kalshi order books in memory from the WebSocket feed. When a sequence number skips, it pulls a fresh snapshot rather than keep updating a book that may be wrong. Over a 48-hour run it averaged 5,852 messages per second across all feeds, and the median time from receipt to book update was 0.01 ms.
 
 ### [JTC FIFA World Cup Forecasting](https://github.com/SouparneyaC/jtc-world-cup-forecasting)
 
-I used pre-match Elo ratings, ordered logistic regression and a Dixon–Coles goal model to forecast match outcomes, with Poisson and Skellam distributions for event counts and differences. I compared match forecasts with bookmaker odds using Brier scores and evaluated submitted probabilities against the crowd.
+My entry in Jump Trading's Probability Cup during the 2026 World Cup. Match outcomes come from pre-match Elo ratings, an ordered logit and a Dixon–Coles goal model. Event counts use Poisson and Skellam distributions. I scored the match model against bookmaker odds with the Brier score, and my submitted probabilities against the crowd.
 
 ### [Transportation Mode Classification from Smartphone Sensors](https://github.com/SouparneyaC/transportation-mode-detection)
 
@@ -18,11 +18,11 @@ I classified five transportation modes (walking, still, bus, car and train) from
 
 ### [Adaptive Pairs Trading](https://github.com/SouparneyaC/quant-research-studies/tree/main/studies/adaptive-pairs-trading)
 
-Can a changing hedge ratio account for the 2024 divergence between Australian and Canadian equity ETFs? I used a Kalman filter to estimate the ratio and tested whether a random forest using the VIX and oil and copper trends improved on a spread threshold alone.
+Australian and Canadian equity ETFs drifted apart in 2024. I let their hedge ratio move over time with a Kalman filter, then tested whether a random forest on the VIX and oil and copper trends did better than a plain spread threshold.
 
 ### [Intra-Firm Hedging Research](https://github.com/SouparneyaC/quant-research-studies/tree/main/studies/pod-divergence)
 
-I examined how firm-level 13F totals can obscure opposing changes in reported holdings. For each stock, I measured the gap between the largest and smallest quarterly percentage changes across D. E. Shaw submanagers.
+A firm's 13F total can hide submanagers moving the same stock in opposite directions. For each stock, I measured the gap between the largest and smallest quarterly percentage changes across D. E. Shaw's submanagers.
 
 ## Technical interests
 
