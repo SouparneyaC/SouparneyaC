@@ -14,7 +14,7 @@ I used pre-match Elo ratings, ordered logistic regression and a Dixon–Coles go
 
 ### [Transportation Mode Classification from Smartphone Sensors](https://github.com/SouparneyaC/transportation-mode-detection)
 
-In a two-person project, we compared nine classifiers across five transportation modes. We used Boruta and recursive feature elimination to study sensor redundancy, then compared XGBoost with 14 selected features and all 36.
+I classified five transportation modes (walking, still, bus, car and train) from 36 smartphone sensor features in R. Boruta kept all 36 features, while recursive feature elimination peaked at 14, and dropping to those 14 cost tuned XGBoost 1.5 points of test accuracy (95.76% against 97.29%). Almost every error was bus, car and train being confused with each other.
 
 ### [Adaptive Pairs Trading](https://github.com/SouparneyaC/quant-research-studies/tree/main/studies/adaptive-pairs-trading)
 
